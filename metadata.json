@@ -1,0 +1,6 @@
+{
+  "name": "ClauseClear",
+  "description": "Understand Before You Sign. AI-powered rental agreement analyzer that surfaces hidden risks, deadlines, missing clauses, fairness observations, and negotiation drafts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
